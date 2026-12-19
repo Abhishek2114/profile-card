@@ -1,6 +1,6 @@
 # The Eval Lab · Abhishek Singh
 
-**AI Quality Reviewer (LLM Engineer + Evaluator)**
+**AI/ML Engineer**
 
 [Live portfolio](https://abhishek2114.github.io/profile-card/) · [Selected work](https://abhishek2114.github.io/profile-card/#work) · [Playground](https://abhishek2114.github.io/profile-card/#playground)
 
